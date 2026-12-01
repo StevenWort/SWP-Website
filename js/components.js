@@ -28,7 +28,7 @@
     }).join('');
 
     return (
-      '<div class="site-banner"><h1><a href="index.html">Steve Wort Photography</a></h1></div>' +
+      '<div class="site-banner"><h1><a href="index.html"><img src="images/logo/swp-logo-horizontal.svg" alt="Steve Wort Photography" width="1404" height="235"></a></h1></div>' +
       '<nav class="site-nav"><ul>' + navItems + '</ul></nav>' +
       '<hr class="site-header-rule">'
     );
